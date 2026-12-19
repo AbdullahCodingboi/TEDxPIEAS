@@ -161,17 +161,10 @@ const teamMembers = [
     name: "Fajar Saleem",
     role: "Lead",
   },
-  {
-    name: "Laiba Batool",
-    role: "Backend Developer",
-  },
-  {
-    name: "Dur-e-adan",
-    role: "Resource Collection & Research",
-  },
+ 
   {
     name: "Abdullah Khalid",
-    role: "Frontend Developer",
+    role: "Developer",
   },
 ];
 const clickableImages = [
